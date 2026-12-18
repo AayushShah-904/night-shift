@@ -1,0 +1,193 @@
+[
+  {
+    "kind": "episodic",
+    "scope": "org",
+    "orgId": "night-shift-org",
+    "content": "Action Episode [SUCCESS score=1.00]: Scout repository and SonarQube project AayushShah-904_night-shift\nSteps: 1. sonarqube_scan [ok] | 2. local_repo_audit [ok]",
+    "tags": [
+      "omega:action-episode",
+      "outcome:success"
+    ],
+    "importance": 0.72,
+    "metadata": {
+      "source": {
+        "timestamp": "2026-12-18T14:26:03.154Z",
+        "protocol": "omega-living-action-ledger/v1"
+      },
+      "ingest": {
+        "omegaLiving": {
+          "kind": "action_episode",
+          "version": 1,
+          "protocol": "omega-living-action-ledger/v1",
+          "fingerprint": "1b538f6cc19b07a724f84afa",
+          "redactedFindingCount": 0,
+          "episode": {
+            "episodeId": "ep_1b538f6cc19b",
+            "goal": "Scout repository and SonarQube project AayushShah-904_night-shift",
+            "actions": [
+              {
+                "stepIndex": 0,
+                "tool": "sonarqube_scan",
+                "touchedFiles": [],
+                "durationMs": 250,
+                "status": "ok"
+              },
+              {
+                "stepIndex": 1,
+                "tool": "local_repo_audit",
+                "touchedFiles": [],
+                "durationMs": 500,
+                "status": "ok"
+              }
+            ],
+            "errors": [],
+            "outcome": "success",
+            "outcomeScore": 1,
+            "startedAt": "2026-12-18T14:26:03.154Z",
+            "finishedAt": "2026-12-18T14:26:03.154Z",
+            "totalDurationMs": 750,
+            "touchedFiles": [],
+            "recalledPlaybookIds": [],
+            "tags": [
+              "omega:action-episode",
+              "outcome:success"
+            ],
+            "fingerprint": "1b538f6cc19b07a724f84afa",
+            "tenant": {
+              "scope": "org",
+              "orgId": "night-shift-org"
+            }
+          }
+        }
+      }
+    },
+    "id": "mem_de4344ee-1b05-460d-82f6-d01a694cf893",
+    "createdAt": "2026-12-18T14:28:42.561Z",
+    "updatedAt": "2026-12-18T14:28:42.561Z"
+  },
+  {
+    "kind": "episodic",
+    "scope": "org",
+    "orgId": "night-shift-org",
+    "content": "Action Episode [SUCCESS score=1.00]: Analyze and prepare remediation for sonar-issue-AaKFI8rfKYHGjQvF8BGc\nSteps: 1. azure-openai [ok]",
+    "tags": [
+      "omega:action-episode",
+      "outcome:success"
+    ],
+    "importance": 0.72,
+    "metadata": {
+      "source": {
+        "timestamp": "2026-12-18T14:28:42.555Z",
+        "protocol": "omega-living-action-ledger/v1"
+      },
+      "ingest": {
+        "omegaLiving": {
+          "kind": "action_episode",
+          "version": 1,
+          "protocol": "omega-living-action-ledger/v1",
+          "fingerprint": "9e13d3b42eed646d9220d4ec",
+          "redactedFindingCount": 0,
+          "episode": {
+            "episodeId": "ep_9e13d3b42eed",
+            "goal": "Analyze and prepare remediation for sonar-issue-AaKFI8rfKYHGjQvF8BGc",
+            "actions": [
+              {
+                "stepIndex": 0,
+                "tool": "azure-openai",
+                "touchedFiles": [],
+                "durationMs": 300,
+                "status": "ok"
+              }
+            ],
+            "errors": [],
+            "outcome": "success",
+            "outcomeScore": 1,
+            "startedAt": "2026-12-18T14:28:42.555Z",
+            "finishedAt": "2026-12-18T14:28:42.555Z",
+            "totalDurationMs": 300,
+            "touchedFiles": [],
+            "recalledPlaybookIds": [],
+            "tags": [
+              "omega:action-episode",
+              "outcome:success"
+            ],
+            "fingerprint": "9e13d3b42eed646d9220d4ec",
+            "tenant": {
+              "scope": "org",
+              "orgId": "night-shift-org"
+            }
+          }
+        }
+      }
+    },
+    "id": "mem_f4605a16-5b9b-401c-b164-9df8e311a6dd",
+    "createdAt": "2026-12-18T14:28:42.630Z",
+    "updatedAt": "2026-12-18T14:28:42.630Z"
+  },
+  {
+    "kind": "episodic",
+    "scope": "org",
+    "orgId": "night-shift-org",
+    "content": "Action Episode [SUCCESS score=1.00]: Verify remediation for sonar-issue-AaKFI8rfKYHGjQvF8BGc\nSteps: 1. typecheck [ok] | 2. test [ok]",
+    "tags": [
+      "omega:action-episode",
+      "outcome:success"
+    ],
+    "importance": 0.72,
+    "metadata": {
+      "source": {
+        "timestamp": "2026-12-18T14:28:46.948Z",
+        "protocol": "omega-living-action-ledger/v1"
+      },
+      "ingest": {
+        "omegaLiving": {
+          "kind": "action_episode",
+          "version": 1,
+          "protocol": "omega-living-action-ledger/v1",
+          "fingerprint": "74b493590418d79fb357b59e",
+          "redactedFindingCount": 0,
+          "episode": {
+            "episodeId": "ep_74b493590418",
+            "goal": "Verify remediation for sonar-issue-AaKFI8rfKYHGjQvF8BGc",
+            "actions": [
+              {
+                "stepIndex": 0,
+                "tool": "typecheck",
+                "touchedFiles": [],
+                "durationMs": 200,
+                "status": "ok"
+              },
+              {
+                "stepIndex": 1,
+                "tool": "test",
+                "touchedFiles": [],
+                "durationMs": 200,
+                "status": "ok"
+              }
+            ],
+            "errors": [],
+            "outcome": "success",
+            "outcomeScore": 1,
+            "startedAt": "2026-12-18T14:28:46.948Z",
+            "finishedAt": "2026-12-18T14:28:46.948Z",
+            "totalDurationMs": 400,
+            "touchedFiles": [],
+            "recalledPlaybookIds": [],
+            "tags": [
+              "omega:action-episode",
+              "outcome:success"
+            ],
+            "fingerprint": "74b493590418d79fb357b59e",
+            "tenant": {
+              "scope": "org",
+              "orgId": "night-shift-org"
+            }
+          }
+        }
+      }
+    },
+    "id": "mem_43ed93b9-99b7-4a20-aeff-dd8c599cf674",
+    "createdAt": "2026-12-18T14:28:46.949Z",
+    "updatedAt": "2026-12-18T14:28:46.949Z"
+  }
+]

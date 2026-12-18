@@ -1,0 +1,16 @@
+{"timestamp":"2026-12-18T14:25:54.471Z","runId":"2026-12-18T14-25-54","agent":"Orchestrator","event":"SHIFT_STARTED","details":{"runId":"2026-12-18T14-25-54","hours":6,"dryRun":false,"logPath":"runs\\night-shift-2026-12-18T14-25-54.jsonl","sonarProjectKey":"AayushShah-904_night-shift"}}
+{"timestamp":"2026-12-18T14:25:54.473Z","runId":"2026-12-18T14-25-54","agent":"Orchestrator","event":"CYCLE_STARTED","details":{"cycle":1}}
+{"timestamp":"2026-12-18T14:25:54.475Z","runId":"2026-12-18T14-25-54","agent":"Scout","event":"SCAN_STARTED","details":{"projectKey":"AayushShah-904_night-shift"}}
+{"timestamp":"2026-12-18T14:25:59.566Z","runId":"2026-12-18T14-25-54","agent":"Scout","event":"SONARQUBE_SCANNED","details":{"qualityGate":"NONE","openIssues":1,"openHotspots":0,"newTasksAdded":1}}
+{"timestamp":"2026-12-18T14:26:03.233Z","runId":"2026-12-18T14-25-54","agent":"Scout","event":"SCAN_COMPLETED","details":{"typecheckOk":true,"validateOk":true,"totalNewTasks":1}}
+{"timestamp":"2026-12-18T14:26:03.235Z","runId":"2026-12-18T14-25-54","agent":"Fixer","event":"TASK_STARTED","details":{"taskId":"sonar-issue-AaKFI8rfKYHGjQvF8BGc","attempt":1,"component":"package.json","severity":"MAJOR"}}
+{"timestamp":"2026-12-18T14:26:54.102Z","runId":"2026-12-18T14-25-54","agent":"Orchestrator","event":"RESUMED_FROM_CHECKPOINT","details":{"runId":"2026-12-18T14-25-54","resumedCount":1,"previousStep":"fixer:sonar-issue-AaKFI8rfKYHGjQvF8BGc","cycleCount":1}}
+{"timestamp":"2026-12-18T14:26:54.106Z","runId":"2026-12-18T14-25-54","agent":"Orchestrator","event":"CYCLE_STARTED","details":{"cycle":2}}
+{"timestamp":"2026-12-18T14:26:54.108Z","runId":"2026-12-18T14-25-54","agent":"Fixer","event":"TASK_STARTED","details":{"taskId":"sonar-issue-AaKFI8rfKYHGjQvF8BGc","attempt":2,"component":"package.json","severity":"MAJOR"}}
+{"timestamp":"2026-12-18T14:28:40.700Z","runId":"2026-12-18T14-25-54","agent":"Orchestrator","event":"RESUMED_FROM_CHECKPOINT","details":{"runId":"2026-12-18T14-25-54","resumedCount":2,"previousStep":"fixer:sonar-issue-AaKFI8rfKYHGjQvF8BGc","cycleCount":2}}
+{"timestamp":"2026-12-18T14:28:40.702Z","runId":"2026-12-18T14-25-54","agent":"Orchestrator","event":"CYCLE_STARTED","details":{"cycle":3}}
+{"timestamp":"2026-12-18T14:28:40.703Z","runId":"2026-12-18T14-25-54","agent":"Fixer","event":"TASK_STARTED","details":{"taskId":"sonar-issue-AaKFI8rfKYHGjQvF8BGc","attempt":3,"component":"package.json","severity":"MAJOR"}}
+{"timestamp":"2026-12-18T14:28:42.636Z","runId":"2026-12-18T14-25-54","agent":"Fixer","event":"TASK_ANALYZED","details":{"taskId":"sonar-issue-AaKFI8rfKYHGjQvF8BGc","provider":"azure-openai","tokensUsed":395}}
+{"timestamp":"2026-12-18T14:28:46.955Z","runId":"2026-12-18T14-25-54","agent":"Verifier","event":"TASK_VERIFIED","details":{"taskId":"sonar-issue-AaKFI8rfKYHGjQvF8BGc","status":"needs_human","typecheckOk":true,"testsOk":true}}
+{"timestamp":"2026-12-18T14:28:46.960Z","runId":"2026-12-18T14-25-54","agent":"Reporter","event":"MORNING_REPORT_UPDATED","details":{"reportPath":"runs\\MORNING_REPORT.md"}}
+{"timestamp":"2026-12-18T14:28:46.964Z","runId":"2026-12-18T14-25-54","agent":"Orchestrator","event":"SHIFT_COMPLETED","details":{"cycles":3,"resumedCount":2,"reportPath":"runs\\MORNING_REPORT.md"}}

@@ -1,0 +1,51 @@
+{
+  "runId": "2026-12-18T14-25-54",
+  "startedAt": "2026-12-18T14:25:54.464Z",
+  "targetEndAt": "2026-12-18T20:25:54.464Z",
+  "lastHeartbeatAt": "2026-12-18T14:28:46.962Z",
+  "status": "completed",
+  "cycleCount": 3,
+  "resumedCount": 2,
+  "totalTokensUsed": 395,
+  "currentStep": "completed",
+  "initialSonar": {
+    "capturedAt": "2026-12-18T14:25:59.566Z",
+    "qualityGateStatus": "NONE",
+    "openIssues": 1,
+    "openHotspots": 0
+  },
+  "latestSonar": {
+    "capturedAt": "2026-12-18T14:25:59.566Z",
+    "qualityGateStatus": "NONE",
+    "openIssues": 1,
+    "openHotspots": 0
+  },
+  "recoveries": [
+    {
+      "recoveredAt": "2026-12-18T14:26:54.097Z",
+      "interruptedTaskId": "sonar-issue-AaKFI8rfKYHGjQvF8BGc",
+      "resumedFromStep": "fixer:sonar-issue-AaKFI8rfKYHGjQvF8BGc"
+    },
+    {
+      "recoveredAt": "2026-12-18T14:28:40.695Z",
+      "interruptedTaskId": "sonar-issue-AaKFI8rfKYHGjQvF8BGc",
+      "resumedFromStep": "fixer:sonar-issue-AaKFI8rfKYHGjQvF8BGc"
+    }
+  ],
+  "tasks": [
+    {
+      "id": "sonar-issue-AaKFI8rfKYHGjQvF8BGc",
+      "source": "sonarqube",
+      "title": "Dependency versions are not predictable if the lock file (package-lock.json, npm-shrinkwrap.json, bun.lock, bun.lockb, pnpm-lock.yaml or yarn.lock) is missing.",
+      "severity": "MAJOR",
+      "component": "package.json",
+      "rule": "text:S8564",
+      "status": "needs_human",
+      "attempts": 3,
+      "updatedAt": "2026-12-18T14:28:46.948Z",
+      "analysis": "Analyzed via azure-openai",
+      "proposedFix": "Diagnosis:\nThe project is missing a lock file (e.g., package-lock.json), which means dependency versions are not locked and can vary between installs, causing unpredictable builds.\n\nMinimal fix:\nRun `npm install` (or the appropriate package manager command) to generate and commit the lock file (package-lock.json) alongside package.json. No change needed inside package.json itself.",
+      "verificationNote": "Local typecheck & tests pass; remediation patch prepared for PR review and SonarQube re-scan."
+    }
+  ]
+}
