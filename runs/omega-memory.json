@@ -61,9 +61,9 @@
         }
       }
     },
-    "id": "mem_de4344ee-1b05-460d-82f6-d01a694cf893",
-    "createdAt": "2026-12-18T14:28:42.561Z",
-    "updatedAt": "2026-12-18T14:28:42.561Z"
+    "id": "mem_fd47d2b2-7260-4060-978f-79c6f80e8345",
+    "createdAt": "2026-12-18T14:38:25.560Z",
+    "updatedAt": "2026-12-18T14:38:25.560Z"
   },
   {
     "kind": "episodic",
@@ -120,9 +120,9 @@
         }
       }
     },
-    "id": "mem_f4605a16-5b9b-401c-b164-9df8e311a6dd",
-    "createdAt": "2026-12-18T14:28:42.630Z",
-    "updatedAt": "2026-12-18T14:28:42.630Z"
+    "id": "mem_6381ab87-cc0a-400b-82de-67247280030d",
+    "createdAt": "2026-12-18T14:38:25.616Z",
+    "updatedAt": "2026-12-18T14:38:25.616Z"
   },
   {
     "kind": "episodic",
@@ -186,8 +186,515 @@
         }
       }
     },
-    "id": "mem_43ed93b9-99b7-4a20-aeff-dd8c599cf674",
-    "createdAt": "2026-12-18T14:28:46.949Z",
-    "updatedAt": "2026-12-18T14:28:46.949Z"
+    "id": "mem_3d655f66-b85c-4eef-bad9-4b8afc033b77",
+    "createdAt": "2026-12-18T14:38:25.618Z",
+    "updatedAt": "2026-12-18T14:38:25.618Z"
+  },
+  {
+    "kind": "episodic",
+    "scope": "org",
+    "orgId": "night-shift-org",
+    "content": "Action Episode [SUCCESS score=1.00]: Analyze and prepare remediation for sonar-issue-AaKJkiRxInGw9lhE54bd\nSteps: 1. azure-openai [ok]",
+    "tags": [
+      "omega:action-episode",
+      "outcome:success"
+    ],
+    "importance": 0.72,
+    "metadata": {
+      "source": {
+        "timestamp": "2026-12-18T14:35:32.054Z",
+        "protocol": "omega-living-action-ledger/v1"
+      },
+      "ingest": {
+        "omegaLiving": {
+          "kind": "action_episode",
+          "version": 1,
+          "protocol": "omega-living-action-ledger/v1",
+          "fingerprint": "61a10a84715e49649a1c5ba7",
+          "redactedFindingCount": 0,
+          "episode": {
+            "episodeId": "ep_61a10a84715e",
+            "goal": "Analyze and prepare remediation for sonar-issue-AaKJkiRxInGw9lhE54bd",
+            "actions": [
+              {
+                "stepIndex": 0,
+                "tool": "azure-openai",
+                "touchedFiles": [],
+                "durationMs": 300,
+                "status": "ok"
+              }
+            ],
+            "errors": [],
+            "outcome": "success",
+            "outcomeScore": 1,
+            "startedAt": "2026-12-18T14:35:32.054Z",
+            "finishedAt": "2026-12-18T14:35:32.054Z",
+            "totalDurationMs": 300,
+            "touchedFiles": [],
+            "recalledPlaybookIds": [],
+            "tags": [
+              "omega:action-episode",
+              "outcome:success"
+            ],
+            "fingerprint": "61a10a84715e49649a1c5ba7",
+            "tenant": {
+              "scope": "org",
+              "orgId": "night-shift-org"
+            }
+          }
+        }
+      }
+    },
+    "id": "mem_6e623cc5-2ff5-478b-955b-0494d4c1dcd8",
+    "createdAt": "2026-12-18T14:38:25.619Z",
+    "updatedAt": "2026-12-18T14:38:25.619Z"
+  },
+  {
+    "kind": "episodic",
+    "scope": "org",
+    "orgId": "night-shift-org",
+    "content": "Action Episode [SUCCESS score=1.00]: Verify remediation for sonar-issue-AaKJkiRxInGw9lhE54bd\nSteps: 1. typecheck [ok] | 2. test [ok]",
+    "tags": [
+      "omega:action-episode",
+      "outcome:success"
+    ],
+    "importance": 0.72,
+    "metadata": {
+      "source": {
+        "timestamp": "2026-12-18T14:35:34.687Z",
+        "protocol": "omega-living-action-ledger/v1"
+      },
+      "ingest": {
+        "omegaLiving": {
+          "kind": "action_episode",
+          "version": 1,
+          "protocol": "omega-living-action-ledger/v1",
+          "fingerprint": "6e8ae0a7f5252e39453e448e",
+          "redactedFindingCount": 0,
+          "episode": {
+            "episodeId": "ep_6e8ae0a7f525",
+            "goal": "Verify remediation for sonar-issue-AaKJkiRxInGw9lhE54bd",
+            "actions": [
+              {
+                "stepIndex": 0,
+                "tool": "typecheck",
+                "touchedFiles": [],
+                "durationMs": 200,
+                "status": "ok"
+              },
+              {
+                "stepIndex": 1,
+                "tool": "test",
+                "touchedFiles": [],
+                "durationMs": 200,
+                "status": "ok"
+              }
+            ],
+            "errors": [],
+            "outcome": "success",
+            "outcomeScore": 1,
+            "startedAt": "2026-12-18T14:35:34.687Z",
+            "finishedAt": "2026-12-18T14:35:34.687Z",
+            "totalDurationMs": 400,
+            "touchedFiles": [],
+            "recalledPlaybookIds": [],
+            "tags": [
+              "omega:action-episode",
+              "outcome:success"
+            ],
+            "fingerprint": "6e8ae0a7f5252e39453e448e",
+            "tenant": {
+              "scope": "org",
+              "orgId": "night-shift-org"
+            }
+          }
+        }
+      }
+    },
+    "id": "mem_c68d0e4c-b100-48ff-ba5d-0d46c27f04ba",
+    "createdAt": "2026-12-18T14:38:25.619Z",
+    "updatedAt": "2026-12-18T14:38:25.619Z"
+  },
+  {
+    "kind": "episodic",
+    "scope": "org",
+    "orgId": "night-shift-org",
+    "content": "Action Episode [SUCCESS score=1.00]: Analyze and prepare remediation for sonar-issue-AaKJkiRxInGw9lhE54be\nSteps: 1. azure-openai [ok]",
+    "tags": [
+      "omega:action-episode",
+      "outcome:success"
+    ],
+    "importance": 0.72,
+    "metadata": {
+      "source": {
+        "timestamp": "2026-12-18T14:35:47.045Z",
+        "protocol": "omega-living-action-ledger/v1"
+      },
+      "ingest": {
+        "omegaLiving": {
+          "kind": "action_episode",
+          "version": 1,
+          "protocol": "omega-living-action-ledger/v1",
+          "fingerprint": "dfa6581ba3b865f1dc2c07f0",
+          "redactedFindingCount": 0,
+          "episode": {
+            "episodeId": "ep_dfa6581ba3b8",
+            "goal": "Analyze and prepare remediation for sonar-issue-AaKJkiRxInGw9lhE54be",
+            "actions": [
+              {
+                "stepIndex": 0,
+                "tool": "azure-openai",
+                "touchedFiles": [],
+                "durationMs": 300,
+                "status": "ok"
+              }
+            ],
+            "errors": [],
+            "outcome": "success",
+            "outcomeScore": 1,
+            "startedAt": "2026-12-18T14:35:47.045Z",
+            "finishedAt": "2026-12-18T14:35:47.045Z",
+            "totalDurationMs": 300,
+            "touchedFiles": [],
+            "recalledPlaybookIds": [],
+            "tags": [
+              "omega:action-episode",
+              "outcome:success"
+            ],
+            "fingerprint": "dfa6581ba3b865f1dc2c07f0",
+            "tenant": {
+              "scope": "org",
+              "orgId": "night-shift-org"
+            }
+          }
+        }
+      }
+    },
+    "id": "mem_3e76c540-28fa-4562-ba9b-c21903ba0c87",
+    "createdAt": "2026-12-18T14:38:25.620Z",
+    "updatedAt": "2026-12-18T14:38:25.620Z"
+  },
+  {
+    "kind": "episodic",
+    "scope": "org",
+    "orgId": "night-shift-org",
+    "content": "Action Episode [SUCCESS score=1.00]: Verify remediation for sonar-issue-AaKJkiRxInGw9lhE54be\nSteps: 1. typecheck [ok] | 2. test [ok]",
+    "tags": [
+      "omega:action-episode",
+      "outcome:success"
+    ],
+    "importance": 0.72,
+    "metadata": {
+      "source": {
+        "timestamp": "2026-12-18T14:35:49.731Z",
+        "protocol": "omega-living-action-ledger/v1"
+      },
+      "ingest": {
+        "omegaLiving": {
+          "kind": "action_episode",
+          "version": 1,
+          "protocol": "omega-living-action-ledger/v1",
+          "fingerprint": "6444f5f8be73a76e3c66f081",
+          "redactedFindingCount": 0,
+          "episode": {
+            "episodeId": "ep_6444f5f8be73",
+            "goal": "Verify remediation for sonar-issue-AaKJkiRxInGw9lhE54be",
+            "actions": [
+              {
+                "stepIndex": 0,
+                "tool": "typecheck",
+                "touchedFiles": [],
+                "durationMs": 200,
+                "status": "ok"
+              },
+              {
+                "stepIndex": 1,
+                "tool": "test",
+                "touchedFiles": [],
+                "durationMs": 200,
+                "status": "ok"
+              }
+            ],
+            "errors": [],
+            "outcome": "success",
+            "outcomeScore": 1,
+            "startedAt": "2026-12-18T14:35:49.731Z",
+            "finishedAt": "2026-12-18T14:35:49.731Z",
+            "totalDurationMs": 400,
+            "touchedFiles": [],
+            "recalledPlaybookIds": [],
+            "tags": [
+              "omega:action-episode",
+              "outcome:success"
+            ],
+            "fingerprint": "6444f5f8be73a76e3c66f081",
+            "tenant": {
+              "scope": "org",
+              "orgId": "night-shift-org"
+            }
+          }
+        }
+      }
+    },
+    "id": "mem_6dea1008-82c9-47be-9a29-001c87b39bd7",
+    "createdAt": "2026-12-18T14:38:25.620Z",
+    "updatedAt": "2026-12-18T14:38:25.620Z"
+  },
+  {
+    "kind": "episodic",
+    "scope": "org",
+    "orgId": "night-shift-org",
+    "content": "Action Episode [FAILURE score=0.10]: Verify remediation for sonar-issue-AaKJkiRxInGw9lhE54bd\nSteps: 1. typecheck [error] | 2. test [ok]",
+    "tags": [
+      "omega:action-episode",
+      "outcome:failure"
+    ],
+    "importance": 0.65,
+    "metadata": {
+      "source": {
+        "timestamp": "2026-12-18T14:37:22.205Z",
+        "protocol": "omega-living-action-ledger/v1"
+      },
+      "ingest": {
+        "omegaLiving": {
+          "kind": "action_episode",
+          "version": 1,
+          "protocol": "omega-living-action-ledger/v1",
+          "fingerprint": "1f1d1f86d8829bd570c743f4",
+          "redactedFindingCount": 0,
+          "episode": {
+            "episodeId": "ep_1f1d1f86d882",
+            "goal": "Verify remediation for sonar-issue-AaKJkiRxInGw9lhE54bd",
+            "actions": [
+              {
+                "stepIndex": 0,
+                "tool": "typecheck",
+                "touchedFiles": [],
+                "durationMs": 200,
+                "status": "error"
+              },
+              {
+                "stepIndex": 1,
+                "tool": "test",
+                "touchedFiles": [],
+                "durationMs": 200,
+                "status": "ok"
+              }
+            ],
+            "errors": [],
+            "outcome": "failure",
+            "outcomeScore": 0.1,
+            "startedAt": "2026-12-18T14:37:22.205Z",
+            "finishedAt": "2026-12-18T14:37:22.205Z",
+            "totalDurationMs": 400,
+            "touchedFiles": [],
+            "recalledPlaybookIds": [],
+            "tags": [
+              "omega:action-episode",
+              "outcome:failure"
+            ],
+            "fingerprint": "1f1d1f86d8829bd570c743f4",
+            "tenant": {
+              "scope": "org",
+              "orgId": "night-shift-org"
+            }
+          }
+        }
+      }
+    },
+    "id": "mem_672c6dee-9782-4351-9526-26cc9097bde8",
+    "createdAt": "2026-12-18T14:38:25.621Z",
+    "updatedAt": "2026-12-18T14:38:25.621Z"
+  },
+  {
+    "kind": "episodic",
+    "scope": "org",
+    "orgId": "night-shift-org",
+    "content": "Action Episode [SUCCESS score=1.00]: Scout repository and SonarQube project AayushShah-904_night-shift\nSteps: 1. sonarqube_scan [ok] | 2. local_repo_audit [error]",
+    "tags": [
+      "omega:action-episode",
+      "outcome:success"
+    ],
+    "importance": 0.72,
+    "metadata": {
+      "source": {
+        "timestamp": "2026-12-18T14:39:50.250Z",
+        "protocol": "omega-living-action-ledger/v1"
+      },
+      "ingest": {
+        "omegaLiving": {
+          "kind": "action_episode",
+          "version": 1,
+          "protocol": "omega-living-action-ledger/v1",
+          "fingerprint": "6fa7d7f9ef41d924cbad3a40",
+          "redactedFindingCount": 0,
+          "episode": {
+            "episodeId": "ep_6fa7d7f9ef41",
+            "goal": "Scout repository and SonarQube project AayushShah-904_night-shift",
+            "actions": [
+              {
+                "stepIndex": 0,
+                "tool": "sonarqube_scan",
+                "touchedFiles": [],
+                "durationMs": 250,
+                "status": "ok"
+              },
+              {
+                "stepIndex": 1,
+                "tool": "local_repo_audit",
+                "touchedFiles": [],
+                "durationMs": 500,
+                "status": "error"
+              }
+            ],
+            "errors": [],
+            "outcome": "success",
+            "outcomeScore": 1,
+            "startedAt": "2026-12-18T14:39:50.250Z",
+            "finishedAt": "2026-12-18T14:39:50.250Z",
+            "totalDurationMs": 750,
+            "touchedFiles": [],
+            "recalledPlaybookIds": [],
+            "tags": [
+              "omega:action-episode",
+              "outcome:success"
+            ],
+            "fingerprint": "6fa7d7f9ef41d924cbad3a40",
+            "tenant": {
+              "scope": "org",
+              "orgId": "night-shift-org"
+            }
+          }
+        }
+      }
+    },
+    "id": "mem_6b739b42-4e2c-412f-af8a-a279b154c87d",
+    "createdAt": "2026-12-18T14:39:50.254Z",
+    "updatedAt": "2026-12-18T14:39:50.254Z"
+  },
+  {
+    "kind": "episodic",
+    "scope": "org",
+    "orgId": "night-shift-org",
+    "content": "Action Episode [SUCCESS score=1.00]: Analyze and prepare remediation for repo-audit-typecheck\nSteps: 1. azure-openai [ok]",
+    "tags": [
+      "omega:action-episode",
+      "outcome:success"
+    ],
+    "importance": 0.72,
+    "metadata": {
+      "source": {
+        "timestamp": "2026-12-18T14:39:52.489Z",
+        "protocol": "omega-living-action-ledger/v1"
+      },
+      "ingest": {
+        "omegaLiving": {
+          "kind": "action_episode",
+          "version": 1,
+          "protocol": "omega-living-action-ledger/v1",
+          "fingerprint": "3a4abe0ddb098888bc8ea251",
+          "redactedFindingCount": 0,
+          "episode": {
+            "episodeId": "ep_3a4abe0ddb09",
+            "goal": "Analyze and prepare remediation for repo-audit-typecheck",
+            "actions": [
+              {
+                "stepIndex": 0,
+                "tool": "azure-openai",
+                "touchedFiles": [],
+                "durationMs": 300,
+                "status": "ok"
+              }
+            ],
+            "errors": [],
+            "outcome": "success",
+            "outcomeScore": 1,
+            "startedAt": "2026-12-18T14:39:52.489Z",
+            "finishedAt": "2026-12-18T14:39:52.489Z",
+            "totalDurationMs": 300,
+            "touchedFiles": [],
+            "recalledPlaybookIds": [],
+            "tags": [
+              "omega:action-episode",
+              "outcome:success"
+            ],
+            "fingerprint": "3a4abe0ddb098888bc8ea251",
+            "tenant": {
+              "scope": "org",
+              "orgId": "night-shift-org"
+            }
+          }
+        }
+      }
+    },
+    "id": "mem_2f62ef29-0241-451e-ae76-f98a4faca2e3",
+    "createdAt": "2026-12-18T14:39:52.490Z",
+    "updatedAt": "2026-12-18T14:39:52.490Z"
+  },
+  {
+    "kind": "episodic",
+    "scope": "org",
+    "orgId": "night-shift-org",
+    "content": "Action Episode [SUCCESS score=1.00]: Verify remediation for repo-audit-typecheck\nSteps: 1. typecheck [ok] | 2. test [ok]",
+    "tags": [
+      "omega:action-episode",
+      "outcome:success"
+    ],
+    "importance": 0.72,
+    "metadata": {
+      "source": {
+        "timestamp": "2026-12-18T14:39:57.351Z",
+        "protocol": "omega-living-action-ledger/v1"
+      },
+      "ingest": {
+        "omegaLiving": {
+          "kind": "action_episode",
+          "version": 1,
+          "protocol": "omega-living-action-ledger/v1",
+          "fingerprint": "ebcf02e61cf2a131f0a5d4f1",
+          "redactedFindingCount": 0,
+          "episode": {
+            "episodeId": "ep_ebcf02e61cf2",
+            "goal": "Verify remediation for repo-audit-typecheck",
+            "actions": [
+              {
+                "stepIndex": 0,
+                "tool": "typecheck",
+                "touchedFiles": [],
+                "durationMs": 200,
+                "status": "ok"
+              },
+              {
+                "stepIndex": 1,
+                "tool": "test",
+                "touchedFiles": [],
+                "durationMs": 200,
+                "status": "ok"
+              }
+            ],
+            "errors": [],
+            "outcome": "success",
+            "outcomeScore": 1,
+            "startedAt": "2026-12-18T14:39:57.351Z",
+            "finishedAt": "2026-12-18T14:39:57.351Z",
+            "totalDurationMs": 400,
+            "touchedFiles": [],
+            "recalledPlaybookIds": [],
+            "tags": [
+              "omega:action-episode",
+              "outcome:success"
+            ],
+            "fingerprint": "ebcf02e61cf2a131f0a5d4f1",
+            "tenant": {
+              "scope": "org",
+              "orgId": "night-shift-org"
+            }
+          }
+        }
+      }
+    },
+    "id": "mem_871a533e-9ab1-4ec2-8d7d-4228e9c6b907",
+    "createdAt": "2026-12-18T14:39:57.352Z",
+    "updatedAt": "2026-12-18T14:39:57.352Z"
   }
 ]

@@ -1,0 +1,10 @@
+{"timestamp":"2026-12-18T14:59:16.072Z","runId":"2026-12-18T14-59-16","agent":"Orchestrator","event":"SHIFT_STARTED","details":{"runId":"2026-12-18T14-59-16","hours":6,"dryRun":false,"logPath":"runs\\night-shift-2026-12-18T14-59-16.jsonl","sonarProjectKey":"AayushShah-904_night-shift"}}
+{"timestamp":"2026-12-18T14:59:16.074Z","runId":"2026-12-18T14-59-16","agent":"Orchestrator","event":"CYCLE_STARTED","details":{"cycle":1}}
+{"timestamp":"2026-12-18T14:59:16.075Z","runId":"2026-12-18T14-59-16","agent":"Scout","event":"SCAN_STARTED","details":{"projectKey":"AayushShah-904_night-shift"}}
+{"timestamp":"2026-12-18T14:59:16.450Z","runId":"2026-12-18T14-59-16","agent":"Scout","event":"SONARQUBE_SCANNED","details":{"qualityGate":"OK","openIssues":2,"openHotspots":0,"newTasksAdded":2}}
+{"timestamp":"2026-12-18T14:59:18.651Z","runId":"2026-12-18T14-59-16","agent":"Scout","event":"SCAN_COMPLETED","details":{"typecheckOk":true,"validateOk":true,"totalNewTasks":2}}
+{"timestamp":"2026-12-18T14:59:18.652Z","runId":"2026-12-18T14-59-16","agent":"Fixer","event":"TASK_STARTED","details":{"taskId":"sonar-issue-AaKJkiRxInGw9lhE54bd","attempt":1,"component":"src/config.ts","severity":"MAJOR"}}
+{"timestamp":"2026-12-18T14:59:28.799Z","runId":"2026-12-18T14-59-16","agent":"Fixer","event":"TASK_ANALYZED","details":{"taskId":"sonar-issue-AaKJkiRxInGw9lhE54bd","provider":"azure-openai","tokensUsed":1196}}
+{"timestamp":"2026-12-18T14:59:31.437Z","runId":"2026-12-18T14-59-16","agent":"Verifier","event":"TASK_VERIFIED","details":{"taskId":"sonar-issue-AaKJkiRxInGw9lhE54bd","status":"needs_human","typecheckOk":true,"testsOk":true}}
+{"timestamp":"2026-12-18T14:59:31.439Z","runId":"2026-12-18T14-59-16","agent":"Reporter","event":"MORNING_REPORT_UPDATED","details":{"reportPath":"runs\\MORNING_REPORT.md"}}
+{"timestamp":"2026-12-18T14:59:31.440Z","runId":"2026-12-18T14-59-16","agent":"Orchestrator","event":"SHIFT_COMPLETED","details":{"cycles":1,"resumedCount":0,"reportPath":"runs\\MORNING_REPORT.md"}}
