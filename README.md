@@ -55,6 +55,12 @@ All progress is persisted atomically after every step to `runs/night-shift-state
 3. Start it again: `npm start -- --hours 6 --interval-sec 5`
 4. Observe `RESUMED_FROM_CHECKPOINT` in `runs/night-shift-*.jsonl` and the recovery entry in `runs/MORNING_REPORT.md`.
 
+## AI Tools Used
+
+- **Tirion** (Sonar) — Used to plan, scaffold, and validate the initial Omega project structure.
+- **Google Antigravity** — Used for architecture planning, debugging Windows-specific Omega memory persistence, and test verification.
+- **Azure OpenAI (`gpt-4.1-mini`)** — Used at runtime by the Fixer agent to analyze SonarQube Cloud issues and prepare remediations.
+
 ## License
 
 MIT — see [LICENSE](LICENSE).
